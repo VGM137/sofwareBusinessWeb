@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Victor Garza - Full Stack Software Developer specializing in React, Node.js, and e-commerce solutions. Experienced in JavaScript, MongoDB, and modern web technologies.">
+    <meta name="keywords" content="Victor Garza, Software Developer, Full Stack Developer, JavaScript, React, Node.js, Frontend Developer, Backend Developer, Web Development">
+    <meta name="author" content="Victor Garza">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://victorgarza.netlify.app/">
+    <meta property="og:title" content="Victor Garza - Software Developer">
+    <meta property="og:description" content="Full Stack Software Developer specializing in React, Node.js, and e-commerce solutions. Building scalable web applications with modern technologies.">
+    <meta property="og:image" content="https://victorgarza.netlify.app/assets/images/victor-garza-og.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://victorgarza.netlify.app/">
+    <meta property="twitter:title" content="Victor Garza - Software Developer">
+    <meta property="twitter:description" content="Full Stack Software Developer specializing in React, Node.js, and e-commerce solutions.">
+    <meta property="twitter:image" content="https://victorgarza.netlify.app/assets/images/victor-garza-og.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://victorgarza.netlify.app/">
+    
+    <title>Victor Garza - Software Developer | Full Stack Web Development</title>
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" as="style">
+    <link rel="preload" href="/assets/css/styles.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Stylesheets -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Victor Garza",
+        "jobTitle": "Software Developer",
+        "description": "Full Stack Software Developer specializing in React, Node.js, and e-commerce solutions",
+        "url": "https://victorgarza.netlify.app",
+        "sameAs": [
+            "https://github.com/vicgmd",
+            "https://linkedin.com/in/victorgarza"
+        ],
+        "knowsAbout": [
+            "JavaScript",
+            "React.js",
+            "Node.js",
+            "MongoDB",
+            "Express.js",
+            "HTML5",
+            "CSS3",
+            "Full Stack Development",
+            "Frontend Development",
+            "Backend Development"
+        ]
+    }
+    </script>
+</head>
+
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header -->
+    <header class="bg-gray-900/80 backdrop-blur-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Victor Garza</a>
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="#about" class="hover:text-indigo-400 transition-colors">About</a>
+                <a href="#experience" class="hover:text-indigo-400 transition-colors">Experience</a>
+                <a href="#skills" class="hover:text-indigo-400 transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+                <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-lg transition-colors">Contact Me</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 hover:text-indigo-400 transition-colors">About</a>
+            <a href="#experience" class="block py-2 hover:text-indigo-400 transition-colors">Experience</a>
+            <a href="#skills" class="block py-2 hover:text-indigo-400 transition-colors">Skills</a>
+            <a href="#projects" class="block py-2 hover:text-indigo-400 transition-colors">Projects</a>
+            <a href="#contact" class="block mt-2 bg-indigo-600 hover:bg-indigo-700 text-white font-medium py-2 px-4 rounded-lg transition-colors text-center">Contact Me</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center py-20 min-h-[70vh] flex flex-col justify-center items-center">
+            <div class="bg-pattern absolute inset-0 z-0 opacity-50"></div>
+            <div class="relative z-10">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Software Solutions Developer</h1>
+                <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-8">
+                    I'm Victor Garza, a highly motivated and results-driven Full Stack Developer. I build intuitive, scalable, and impactful web applications by driving continuous quality improvements and fostering collaboration.
+                </p>
+                <a href="#projects" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-lg text-lg transition-transform transform hover:scale-105">View My Work</a>
+            </div>
+        </section>
+
+        <!-- About Me -->
+        <section id="about" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <img src="https://placehold.co/400x400/1a202c/7e8a9c?text=VG" alt="Victor Garza" class="rounded-full shadow-lg mx-auto border-4 border-gray-700">
+                </div>
+                <div class="md:w-2/3">
+                    <p class="text-gray-400 mb-4 text-lg">
+                        Hello! I'm a software developer who combines a background in Industrial Design with full-stack expertise to create exceptional digital products. My passion is solving complex real-world problems at scale and enhancing user interaction to drive significant business outcomes.
+                    </p>
+                    <p class="text-gray-400 mb-4 text-lg">
+                        I specialize in leading technical change and fostering high-impact collaboration within agile, multidisciplinary teams. Whether architecting a backend service or designing a user-friendly frontend, I am committed to delivering quality and innovation in every project.
+                    </p>
+                     <p class="text-gray-400 text-lg">
+                        I thrive on continuous learning and applying new technologies to create more efficient and elegant solutions.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Professional Experience</h2>
+            <div class="relative border-l-2 border-indigo-500 max-w-3xl mx-auto">
+                 <!-- Experience Item 1 -->
+                <div class="mb-12 ml-6">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 bg-indigo-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">July 2024 - Present</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Frontend Developer</h3>
+                    <p class="text-indigo-400 font-medium">BBVA</p>
+                    <p class="text-gray-400 mt-2">
+                        Drove continuous quality improvements for critical internal applications, reducing post-release defects. Acted as a Trusted Change Lead, validating deployment processes and ensuring seamless integration into production.
+                    </p>
+                </div>
+                <!-- Experience Item 2 -->
+                <div class="mb-12 ml-6">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 bg-indigo-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">September 2023 - July 2024</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Frontend Developer</h3>
+                    <p class="text-indigo-400 font-medium">SNGULAR</p>
+                    <p class="text-gray-400 mt-2">
+                        Developed and maintained sophisticated applications for BBVA's Central Areas using JavaScript (Cells) and Java (Spring). Championed rigorous development best practices and orchestrated SCRUM processes to improve team efficiency.
+                    </p>
+                </div>
+                <!-- Experience Item 3 -->
+                 <div class="mb-12 ml-6">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 bg-indigo-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">2023 - 2025</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Full Stack Developer (Freelance)</h3>
+                    <p class="text-indigo-400 font-medium">All Nutrition</p>
+                    <p class="text-gray-400 mt-2">
+                       Engineered comprehensive full-stack solutions to transform the user purchase journey. Designed and integrated a personalized carrier service and a robust API for seamless checkout interaction using Node.js, Express.js, and MongoDB.
+                    </p>
+                </div>
+                <!-- Experience Item 4 -->
+                <div class="ml-6">
+                    <div class="absolute -left-[11px] top-1 w-5 h-5 bg-indigo-500 rounded-full border-4 border-gray-900"></div>
+                    <p class="text-sm text-gray-400">February 2022 - September 2023</p>
+                    <h3 class="text-xl font-bold text-white mt-1">Frontend Developer</h3>
+                    <p class="text-indigo-400 font-medium">Atoms eCommerce</p>
+                    <p class="text-gray-400 mt-2">
+                        Developed and delivered innovative web solutions that enhanced e-commerce functionality for high-profile brands like Crocs Mexico. Pioneered new applications for the Shopify platform, expanding business capabilities.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Technical Skills</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 max-w-4xl mx-auto">
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 9l4 12h14l4-12L12 2zm3.42 16.09L12 15.27l-3.42 2.82 1-4.28L6.2 11.23l4.38-.37L12 7l1.42 3.86 4.38.37-3.38 2.62 1 4.28z"/></svg>
+                    <span class="font-medium">JavaScript (ES6+)</span>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93s3.05-7.44 7-7.93v15.86zm2-15.86c3.95.49 7 3.85 7 7.93s-3.05 7.44-7 7.93V4.07z"/></svg>
+                    <span class="font-medium">React.js</span>
+                </div>
+                 <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                    <span class="font-medium">Node.js</span>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 10h.01M15 10h.01M10 14h4"></path></svg>
+                    <span class="font-medium">HTML5 & CSS3</span>
+                </div>
+                 <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l4-4 4 4m0 6l-4 4-4-4"></path></svg>
+                    <span class="font-medium">GraphQL/API REST</span>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4M4 7s0 0 0 0m16 0s0 0 0 0M12 15c-4.418 0-8-1.79-8-4"></path></svg>
+                    <span class="font-medium">MongoDB</span>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9h2m8 0h2M5 15h2m8 0h2m-6-6h2m-2 6h2m-1-3a1 1 0 11-2 0 1 1 0 012 0z"></path></svg>
+                    <span class="font-medium">Express.js</span>
+                </div>
+                 <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    <span class="font-medium">Shopify Ecosystem</span>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                     <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.24a2 2 0 00-1.806.547a2 2 0 00-.547 1.806l.477 2.387a6 6 0 00.517 3.86l.158.318a6 6 0 00.517 3.86l2.387.477a2 2 0 001.806-.547a2 2 0 00.547-1.806l-.477-2.387a6 6 0 00-.517-3.86l-.158-.318a6 6 0 00-.517-3.86l-2.387-.477a2 2 0 00-.547-1.806z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.586l.586.586a2 2 0 010 2.828l-3 3a2 2 0 01-2.828 0l-1-1a2 2 0 010-2.828l3-3a2 2 0 012.828 0z"></path></svg>
+                    <span class="font-medium">Git & GitHub</span>
+                </div>
+                <div class="flex flex-col items-center bg-gray-800 p-6 rounded-lg shadow-lg hover:bg-gray-700/50 transition-colors">
+                    <svg class="w-12 h-12 text-indigo-400 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V7a2 2 0 012-2h5l4 4v6a2 2 0 01-2 2h-1"></path></svg>
+                    <span class="font-medium">Agile/SCRUM</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/1a202c/3c366b?text=Project+One" alt="Project One" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Shopify Checkout Extensions</h3>
+                        <p class="text-gray-400 mb-4">Led a critical modernization initiative for All Nutrition's online store by migrating its purchase flow to Shopify Checkout Extensions, improving conversion rates.</p>
+                        <a href="#" class="text-indigo-400 hover:text-indigo-300 font-medium">View Project &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/1a202c/3c366b?text=Project+Two" alt="Project Two" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">E-commerce Solutions for Brands</h3>
+                        <p class="text-gray-400 mb-4">Developed innovative web solutions enhancing e-commerce functionality for high-profile brands, including Crocs Mexico, Latex Mask, and Achemex.</p>
+                        <a href="#" class="text-indigo-400 hover:text-indigo-300 font-medium">View Project &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden group transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/1a202c/3c366b?text=Project+Three" alt="Project Three" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-white mb-2">Internal Banking Applications</h3>
+                        <p class="text-gray-400 mb-4">Maintained and improved sophisticated applications for BBVA's central operations using JavaScript (Cells) and Java (Spring), supporting core internal processes.</p>
+                        <a href="#" class="text-indigo-400 hover:text-indigo-300 font-medium">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Contact -->
+        <section id="contact" class="py-20">
+            <h2 class="text-3xl font-bold text-center mb-4 text-white">Get In Touch</h2>
+            <p class="text-center text-gray-400 max-w-2xl mx-auto mb-12">
+                Have a project in mind or just want to say hello? My inbox is always open. I'll get back to you as soon as possible!
+            </p>
+            <form netlify name="contact" method="POST" class="max-w-xl mx-auto">
+                <input type="hidden" name="form-name" value="contact">
+                <div class="form-group">
+                    <label for="name" class="form-label">Name *</label>
+                    <input type="text" id="name" name="name" required class="form-input" aria-describedby="name-error">
+                </div>
+                <div class="form-group">
+                    <label for="email" class="form-label">Email *</label>
+                    <input type="email" id="email" name="email" required class="form-input" aria-describedby="email-error">
+                </div>
+                <div class="form-group">
+                    <label for="message" class="form-label">Message *</label>
+                    <textarea id="message" name="message" rows="5" required class="form-input" aria-describedby="message-error"></textarea>
+                </div>
+                <div class="text-center">
+                    <button type="submit" class="btn-primary">
+                        <span>Send Message</span>
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; 2025 Victor Garza. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/assets/js/main.js"></script>
+
+</body>
+
+</html>
+

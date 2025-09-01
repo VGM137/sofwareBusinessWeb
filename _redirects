@@ -1,0 +1,20 @@
+# Netlify redirects file
+# https://docs.netlify.com/routing/redirects/
+
+# SPA fallback
+/*    /index.html   200
+
+# Contact form submission
+/contact  /.netlify/functions/contact  200  methods=POST
+
+# Legacy URLs (if migrating from another platform)
+/home     /           301
+/about    /#about     301
+/work     /#projects  301
+/portfolio /#projects 301
+
+# Force HTTPS
+http://victorgarza.netlify.app/*  https://victorgarza.netlify.app/:splat  301!
+
+# API proxying (if needed for external services)
+/api/*  https://api.example.com/:splat  200
