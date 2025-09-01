@@ -1,0 +1,47 @@
+{
+  "name": "victor-garza-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio website for Victor Garza - Software Developer",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "build": "echo 'Static site - no build process needed'",
+    "preview": "npx live-server --port=3001 --open=index.html",
+    "validate": "npx html-validate index.html",
+    "lighthouse": "npx lighthouse http://localhost:3000 --output=html --output-path=./lighthouse-report.html"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "frontend",
+    "fullstack",
+    "javascript",
+    "react",
+    "nodejs"
+  ],
+  "author": {
+    "name": "Victor Garza",
+    "email": "victorgestaltung@gmail.com",
+    "url": "https://victorgarzadevelopment.dev"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vicgmd/portfolio"
+  },
+  "homepage": "https://victorgarzadevelopment.netlify.app",
+  "devDependencies": {
+    "html-validate": "^8.0.0",
+    "lighthouse": "^11.0.0",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "defaults",
+    "not IE 11",
+    "not op_mini all"
+  ]
+}

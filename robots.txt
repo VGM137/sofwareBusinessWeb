@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://victorgarza.netlify.app/sitemap.xml
+
+# Block access to sensitive files
+Disallow: /netlify.toml
+Disallow: /.netlify/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /node_modules/
+Disallow: /.git/
+Disallow: /.env
+Disallow: /assets/css/*.map
+Disallow: /assets/js/*.map
+
+# Crawl delay (optional)
+Crawl-delay: 1
